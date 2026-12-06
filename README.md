@@ -43,7 +43,7 @@ Churn is highest among new customers on flexible plans.
 Churners averaged about 18 months of tenure against about 37 for customers who stayed, and paid about $74 a month against about $61.
 
 ![Churn rate by contract](reports/figures/churn_by_contract.png)
-![Tenure by churn](reports/figures/tenure_by_churn.png)
+![Tenure by churn](reports/figures/tenure_distribution_by_churn.png)
 
 ## Approach
 
